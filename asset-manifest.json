@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/uragen/static/css/main.fce420fc.css",
+    "main.js": "/uragen/static/js/main.73e52132.js",
+    "index.html": "/uragen/index.html",
+    "main.fce420fc.css.map": "/uragen/static/css/main.fce420fc.css.map",
+    "main.73e52132.js.map": "/uragen/static/js/main.73e52132.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fce420fc.css",
+    "static/js/main.73e52132.js"
+  ]
+}
