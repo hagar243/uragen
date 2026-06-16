@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/uragen/static/css/main.fce420fc.css",
-    "main.js": "/uragen/static/js/main.5acb282a.js",
+    "main.js": "/uragen/static/js/main.c3b335bc.js",
     "index.html": "/uragen/index.html",
     "main.fce420fc.css.map": "/uragen/static/css/main.fce420fc.css.map",
-    "main.5acb282a.js.map": "/uragen/static/js/main.5acb282a.js.map"
+    "main.c3b335bc.js.map": "/uragen/static/js/main.c3b335bc.js.map"
   },
   "entrypoints": [
     "static/css/main.fce420fc.css",
-    "static/js/main.5acb282a.js"
+    "static/js/main.c3b335bc.js"
   ]
 }
